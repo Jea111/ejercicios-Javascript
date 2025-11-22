@@ -1,0 +1,70 @@
+PARTE 1 — Preguntas Teóricas Cortas (15 minutos)
+
+ Responde en máximo 2–3 líneas cada una.
+
+¿Qué diferencia hay entre let, const y var?
+
+    //     var
+             // Ámbito: Tiene un alcance global o de función. Si se declara fuera de una función, estará disponible en todo el programa. Si se declara dentro de una función, solo será accesible dentro de ella.
+
+   
+    
+    let
+
+        Ámbito: Tiene un alcance de bloque, es decir, solo está disponible dentro de las llaves {} donde se declara.
+
+    const
+
+        Ámbito: Igual que let, tiene un alcance de bloque.
+
+// ¿Qué es el scope en JavaScript?
+
+    El scope en JavaScript se refiere al contexto de ejecución en el que las variables y expresiones son accesibles o "visibles". Determina qué partes del código pueden acceder a una variable específica. Existen dos tipos principales de scope: global y local.
+
+// Explica qué es el hoisting.
+
+    Hoisting es un comportamiento en JavaScript que permite que las declaraciones de variables y funciones sean procesadas antes de que el código sea ejecutado. Esto significa que puedes usar variables o funciones antes de declararlas en el código, aunque su valor puede no estar disponible inmediatamente.
+
+// ¿Qué es una promesa y en qué casos la usarías?
+
+    Una promesa es un objeto que representa el resultado eventual de una operación asincrónica. En lugar de devolver un valor inmediatamente, una promesa actúa como un "proxy" que promete entregar un valor en el futuro, ya sea porque la operación se completó con éxito o porque falló.
+
+En términos simples, una promesa tiene tres estados posibles:
+
+Pendiente (pending): La operación aún no se ha completado.
+
+Cumplida (fulfilled): La operación se completó con éxito y se devolvió un valor.
+
+Rechazada (rejected): La operación falló y se devolvió un motivo de error.
+
+Ejemplo Básico:
+
+const miPromesa = new Promise((resolve, reject) => {
+setTimeout(() => {
+resolve("¡Operación exitosa!");
+}, 2000);
+});
+
+miPromesa
+.then((resultado) => {
+console.log(resultado); // "¡Operación exitosa!"
+})
+.catch((error) => {
+console.error("Error:", error);
+});
+En este ejemplo, la promesa se resuelve después de 2 segundos con el mensaje "¡Operación exitosa!". Si hubiera un error, se manejaría en el bloque catch.
+
+
+// ¿Cuál es la diferencia entre == y ===?
+    == igual a
+    === identico a
+     
+
+// ¿Qué es el DOM?
+El DOM (Document Object Model) es una interfaz de programación que representa la estructura de un documento HTML o XML como un árbol de nodos. Cada nodo en este árbol corresponde a una parte del documento, como etiquetas, atributos o contenido de texto. Este modelo permite a los lenguajes de programación, como JavaScript, interactuar con el documento para modificar su estructura, estilo o contenido dinámicamente.
+
+    
+
+// ¿Qué es JSON y para qué se usa?
+
+ es un formato de texto ligero y estándar utilizado para almacenar y transferir datos estructurados

@@ -1,0 +1,40 @@
+// PARTE 4 — DOM y Mini App (50 minutos)
+
+// Crea un archivo index.html y un script.js.
+
+// 4.1 – Renderización dinámica
+
+// En el HTML crea:
+
+// <input id="tareaInput" placeholder="Escribe una tarea" />
+// <button id="agregarBtn">Agregar</button>
+// <ul id="lista"></ul>
+
+// 4.2 – Funcionalidad
+
+// En el JS:
+
+// Implementa una pequeña aplicación To-Do (lista de tareas) con estas características:
+
+// Al pulsar “Agregar”:
+
+// Tomar el texto del input
+
+// Agregar una nueva <li> dentro del <ul>
+
+// Limpiar el input
+
+// Cada tarea debe tener un botón Eliminar para borrarla del DOM.
+
+// Validación:
+
+// No permitir agregar tareas vacías.
+
+// Mostrar un mensaje en consola si el input está vacío.
+
+// Ejemplo visual esperado:
+
+// Comprar pan [Eliminar]
+// Estudiar JavaScript [Eliminar]
+
+
